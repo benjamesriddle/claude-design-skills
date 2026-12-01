@@ -1,0 +1,27 @@
+{
+  "enabledPlugins": {
+    "interfaces@interfaces": true,
+    "emil@emilkowalski": true,
+    "taste-skill@taste-skill": true
+  },
+  "extraKnownMarketplaces": {
+    "interfaces": {
+      "source": {
+        "source": "github",
+        "repo": "jakubkrehel/skills"
+      }
+    },
+    "emilkowalski": {
+      "source": {
+        "source": "github",
+        "repo": "emilkowalski/skills"
+      }
+    },
+    "taste-skill": {
+      "source": {
+        "source": "github",
+        "repo": "Leonxlnx/taste-skill"
+      }
+    }
+  }
+}
