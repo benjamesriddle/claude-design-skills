@@ -34,7 +34,44 @@ Build the site and look at both pages at 390px and 1440px wide. Then run:
 
 Combine the results with the findings below into one ranked list, and show it to Ben before editing.
 
-## Step 2: Montausier, what to change
+## Step 2: Montausier, rewrite it in Ben's voice
+**This is the main job.** Ben's verdict: the Montausier copy reads like ChatGPT and doesn't sound like his essays. Don't just edit sentences. Rewrite the case from its facts, using his sentence structure. Before writing a word, read all of `src/content/notes/how-ai-turned-me-into-an-accidental-medievalist/index.md` and `what-getting-a-car-towed-taught-me-about-experience-design/index.md`. Those essays are the benchmark (`docs/portfolio-voice-direction.md` says so).
+
+### Where the current copy goes wrong
+| What it does now | Example |
+| --- | --- |
+| Lists of three abstract nouns, everywhere | "a purpose that suits the place, that people would value and that could sustain the work the house needs"; "the perspective, sources, steps, deliverables and review criteria" |
+| Every sentence the same medium length, with no short lines, questions or turns | Almost the whole case |
+| Stock phrases | "waiting for its next chapter", "a remarkable house without a clear role", "into the same picture", "Each round of research and design tested the other", "The result is a rapid prototype…" |
+| Deliverable lists in place of decisions | "positioning, copy, visual identity and icons, and built a concept website" (in the summary, the excerpt and the body) |
+| Caveats tacked on in a detached tone | "It did not prove premium demand, construction feasibility or an investment-ready acquisition"; the final disclaimer paragraph |
+| **The real story is missing** | The case says "Self-initiated" but never says *why*. The essay has the hook: a family-surname search led to Montausier, it was on Airbnb, and then it turned out to be for sale. |
+
+### How Ben actually writes (from the essays)
+- **He opens with a concrete scene or a confession,** not a summary: "In the summer of my sabbatical, I did not set out to become an amateur medievalist."
+- **He uses one-line paragraphs as turns:** "Then things got strange." / "It was on Airbnb." / "*It was for sale.*" / "Not exactly the closing ritual I had imagined."
+- **He lists in fragments, not clauses:** "The room. The lighting. The music." / "*Rudel. Rudellus. Ridel.*"
+- **He asks questions in runs,** in the reader's head: "Where do I park? Which door do I enter? Am I early?"
+- **He names specifics instead of categories:** the Gibbes Museum, a $250 fine, Geoffrey Ridel, Sauvignon blanc.
+- **He turns a story into a principle, then stops:** "Coherence is not evidence." / "I had designed an event. I had not designed everything someone had to move through in order to participate in it."
+- **His humor is dry and sometimes at his own expense:** "So I did what every great researcher apparently does in 2026. I opened ChatGPT."
+- **He puts uncertainty inside the story,** as part of his method, instead of adding it as a disclaimer.
+- **He uses italics for emphasis** and for questions he's asking himself.
+
+### What to do
+1. **Open with the origin story** in 3–5 lines, taken from the essay. Then pivot to the question the case is really about, something like *what is a house like this actually for?* Link to the essay for the full version.
+2. **Use the essay's *know / infer / imagine* method as the case's spine.** What the site visit and documents *showed*, what the research suggested was *reasonable to infer* (audience, demand, regional pull) and what the design work *imagined* (brand, room studies, website). This turns all the caveats into the method itself: the "proposed" labels become the *imagine* layer, not repeated warnings.
+3. **Write headings that make a point,** as the essays do ("The machine was very good at getting lost"), not process labels.
+4. **Let the house supply the details.** The green man over the doorway, the gallery arches, walnut and oak in midsummer, slate from the turret. One specific detail beats three abstract nouns.
+5. **Vary sentence length on purpose.** Each section should have at least one short line that turns or lands the point.
+6. **Keep the humor occasional and earned by the project,** like one raised eyebrow per section at most. Don't force jokes.
+7. **Test every sentence:** could another consultancy publish it unchanged? If so, rewrite it with a specific fact or decision. This test comes from `docs/portfolio-voice-direction.md`.
+
+**Things that must not change:** the facts, the proposed/ongoing status, the credit for AI-assisted work and the image labels. The rewrite changes the voice, not the claims. Use only facts from the current case, the handoff doc and the essay.
+
+**How to work:** rewrite the opening section first and show it to Ben before doing the rest, so he can calibrate the voice. Then run `/interfaces:better-writing` on the full draft. If installed, also run the B2B Personal Branding plugin's `handcrafted-voice-audit` (it flags AI-sounding words), or the Website Copywriting plugin's `copy-edit`. Finish with `/emil:learn-taste`, so Ben's corrections become saved voice rules.
+
+### Structure and visuals
 These are findings from a first read; confirm them during diagnosis.
 
 - **Cut it to about 1,000–1,100 words.** The handoff doc sets 800–1,100. At 1,890 it's the longest case on the site.
@@ -82,6 +119,7 @@ The structure is already good: the headings argue a point, the length is sensibl
 
 ## Done when
 - [ ] Montausier is about 1,000–1,100 words with 12–15 visuals and argued headings, and its status is stated once and clearly.
+- [ ] Montausier reads like Ben's essays: it opens with the origin story, is structured around know/infer/imagine, has varied sentence length, and has no stock phrases or lists of three abstract nouns. Ben has approved the voice of the opening section before the rest was rewritten.
 - [ ] Kate Shaw shows at least one real outcome or a before/after, and every claim can be traced to something Ben provided.
 - [ ] Both pages pass at 390, 768 and 1440px.
 - [ ] The changes are on a branch, Ben has reviewed them, and nothing is published without his approval.
