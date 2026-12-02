@@ -104,9 +104,53 @@ The structure is already good: the headings argue a point, the length is sensibl
   - Check that kateshaw.me still matches the screenshots.
   - Add a project-specific quote only if Ben supplies one.
 
-## Step 4: Visual pass on both pages
-- Use the case template's existing components. Apply fixes from Step 1's interface audit only where they relate to these two pages.
-- *Optional:* use `refero-design` to compare the pages with 3–5 strong designer case studies, looking at pacing, how images and text alternate, and how outcomes are shown. Adopt patterns only if they fit the current design system.
+## Step 4: Images, brand demos and UX demos
+Use the case template's existing parts: hero slides, image galleries, `<div class="portraits">` pairs, `<div class="screens">` and `<app-render>` screen recordings (see `src/plugins/rehype-app-render.mjs` and the existing recordings in `public/media/renders/`). Don't add new components unless Ben approves.
+
+**Before choosing anything, research references:** run `refero-design`, which researches real designer case studies before designing. Find 3–5 strong ones that show both brand and digital work, and note how they order images, how they show a brand system, and how they show interaction. Show Ben the patterns you'd borrow before changing anything.
+
+### How to choose each image
+Every image must pass all of these, or it goes:
+1. **It proves a claim in the text next to it.** Its caption states that claim, not just what's in the picture.
+2. **It's legible at 390px wide.** If you can't read the text in it on a phone, crop it, split it or drop it.
+3. **It's sharp.** The source should be at least twice its display width, with no blown-up crops.
+4. **It's labelled honestly:** existing photo, proposed design study, mockup, or AI-assisted image. Check with Ben which images were AI-assisted. Don't guess.
+5. **It isn't redundant.** It repeats neither a hero image nor another image's point.
+6. **The sequence alternates kinds of evidence,** such as place → idea → system → use, instead of three boards in a row.
+
+Prefer pairs that show a decision: existing vs. proposed, reference vs. result, before vs. after.
+
+### Brand demos
+Show the **logic** of the system before its **applications:**
+- **Where it comes from:** photo → mark, or material → color.
+- **The system:** the marks family and the palette with its sources.
+- **Type in use,** not a type specimen.
+- **Applications,** clearly labelled as mockups.
+
+Keep backgrounds and frames consistent across the brand boards, and keep aspect ratios consistent within a gallery. Text baked into a board (headlines, labels) must be readable at 390px, or the board should be split up and the text moved into captions.
+
+### UX demos
+- **Use recordings to show interaction:** one task per clip, 10–20 seconds, no wandering cursor. The poster frame should show the interesting state, and the caption should say what to notice. Match the size, compression and controls of the existing recordings.
+- **Static screens should show the flow,** not a contact sheet. Use one overview, then crop tightly to the 1–2 screens where a decision is readable. That decision might be the offer structure, the existing-vs-proposed toggle or the floor picker.
+- **Show at least one mobile view** wherever mobile was designed.
+
+### Montausier: specific fixes
+- **`b04-origin` (house → mark):** this is the hero of the brand argument, so place it early. Its baked-in heading duplicates the case text, so crop it off or split the board into four pairs. **Replace the blurry rosette photo** with a sharper crop. If none exists, flag it to Ben.
+- **`b05-palette`, `b03-system`:** keep them. Check that the labels are legible at 390px.
+- **`b06-type`, `01b-process`:** cut them (see Step 2).
+- **`w02-screens`:** the four tiny browser windows can't be read. Replace them with one or two tight crops, for example the room explorer's existing/proposed toggle and the estate map. Or add a second short recording, of the estate map or the mobile journey, alongside the existing room-explorer video.
+- **`07a-table` and `07b-bike` lifestyle scenes:** confirm with Ben whether they're AI-assisted and label them accurately. Keep them only if they support the "a day at Montausier" idea in the text next to them.
+- **Ordering:** follow the know/infer/imagine structure. Site photos go with *know*; the research goes with *infer* (one image at most); brand, room studies and the website go with *imagine*.
+
+### Kate Shaw: specific fixes
+- **`02-board-strategy` and `03-board-identity`:** their text can't be read. Replace each with 1–2 tight crops that show something specific, such as the art direction wall next to the final identity, or one worksheet with Kate's answers. That keeps the "a lab, not a questionnaire" claim visible. Check with Ben that showing Kate's worksheet content is OK.
+- **`09-pages`:** keep it as the overview, then add a tight crop of the Services offer cards. That's where the three-offer decision shows.
+- **Add a UX demo:** if kateshaw.me still matches the screenshots, record a short clip following the path from the promise on the homepage, to Services, to opening an offer, to contact. Add a mobile version if possible. If the site has changed, use only the screenshots and say so in the caption.
+- **`05-logos`, `06-colour-type`, `07-symbols`:** good. Add the Ellsworth Kelly reference next to the logomark, or the flag/K sketch if one exists, so the origin of the mark is shown as well as described.
+- **`01-claim`, `07-symbols`:** add captions that make a point.
+
+### Also apply
+- Fixes from Step 1's interface audit, where they affect these two pages.
 
 ## Step 5: Verify and hand back
 - Build the site and check both pages at 390, 768 and 1440px wide: images, captions, alt text, the room-explorer video and keyboard navigation.
@@ -121,5 +165,7 @@ The structure is already good: the headings argue a point, the length is sensibl
 - [ ] Montausier is about 1,000–1,100 words with 12–15 visuals and argued headings, and its status is stated once and clearly.
 - [ ] Montausier reads like Ben's essays: it opens with the origin story, is structured around know/infer/imagine, has varied sentence length, and has no stock phrases or lists of three abstract nouns. Ben has approved the voice of the opening section before the rest was rewritten.
 - [ ] Kate Shaw shows at least one real outcome or a before/after, and every claim can be traced to something Ben provided.
+- [ ] Every image passes the six selection tests, and nothing has text that can't be read at 390px.
+- [ ] Both cases show their brand system's origin before its applications, and each has at least one interaction demo or a legible crop of a key screen.
 - [ ] Both pages pass at 390, 768 and 1440px.
 - [ ] The changes are on a branch, Ben has reviewed them, and nothing is published without his approval.
