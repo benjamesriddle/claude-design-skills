@@ -50,6 +50,23 @@ These points are tagged the same way as the design section below. **[stated]** m
     - "a Parisian Left Bank collector's sensibility with regional brocante accents".
 11. **[stated, per project]** **Calls to action.** "Get started" everywhere in Atelierista. "Partner" on the Montausier button.
 
+## How Ben writes: patterns in his own sentences
+
+Ben confirmed these on 3 December. They describe his own copy (the Life cards, the region paragraph, his bio, the Kate Shaw lines, the Atelierista hero). Use them as craft guidance, not as templates to repeat.
+
+1. **The sweep from one place to another.** "From the vineyards of Bordeaux to the grand cognac houses of the Charente, the quays of the Gironde, and the wild Atlantic coast…" and "from breakfast on the upper arcade to dinner under the ancient walnut trees."
+2. **Close up, then out to the wide view.** A sentence starts with the reader's hands and ends on the horizon, the season or history: "Pull up a chair at a long table in the walnut grove and enjoy a meal under trees as the sun sets in the Charente."
+3. **Concede first, then reframe.** "While the southern Charente… might not be on the top 10 lists for global travel, it sits within easy reach of places that set the standard for French hospitality."
+4. **End on the purpose and the audience.** "…to create a coherent visual world that makes the project tangible to an audience hungry for authenticity."
+5. **Lists of three are fine when they name concrete things.** Write "steer growth, change and culture" or "friends, family, advisors and prospective buyers". The thing to avoid is the abstract list: "architecture, history and setting".
+6. **Lyrical language mixed with casual idiom.** "Sultry afternoon breeze" and "rustling treetops" sit next to "hit the trail", "stretch it out", "your next big idea" and "safe and sound".
+7. **Tactile, human metaphors over abstract ones.** "Imprint on the estate" became "fingerprints behind". "Shaped Montausier's land, buildings and grounds" became "meet the people and moments that shaped Montausier through the ages".
+8. **History beneath the present.** Ben describes the old market hall, the horse stable turned atelier, and "the castle that stood here long before the Michon manor". Another example: "a house whose story reached far beyond its renown."
+9. **Credit goes to the client.** "The visual references that Kate added and responded to." Ben describes himself as "a peer, a partner and co-creator".
+10. **Outcomes are about how people feel and what they can now do, not metrics.** "Chart her own course… with confidence." "States of being that Kate and her audience move through as they navigate change."
+
+**Watch for: his signature phrases.** These are his, and they repeat easily: *ripe for*, *next chapter*, *bring to life*, *confidence*, *unhurried*, *invitation*. Use each one at most once per page. "Ripe for" appeared three times in one day's drafts. Also watch for travel-copy stock endings such as "your next adventure awaits".
+
 ## Design
 
 **Read this first.** Most of Ben's design feedback is about one element on one page. It isn't a general rule. Each point below is tagged:
