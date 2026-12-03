@@ -2,7 +2,9 @@
   "enabledPlugins": {
     "interfaces@interfaces": true,
     "emil@emilkowalski": true,
-    "taste-skill@taste-skill": true
+    "taste-skill@taste-skill": true,
+    "unslop@heydamir": true,
+    "hallmark@hallmark": true
   },
   "extraKnownMarketplaces": {
     "interfaces": {
@@ -21,6 +23,18 @@
       "source": {
         "source": "github",
         "repo": "Leonxlnx/taste-skill"
+      }
+    },
+    "heydamir": {
+      "source": {
+        "source": "github",
+        "repo": "heydamir/unslop"
+      }
+    },
+    "hallmark": {
+      "source": {
+        "source": "github",
+        "repo": "nutlope/hallmark"
       }
     }
   }
