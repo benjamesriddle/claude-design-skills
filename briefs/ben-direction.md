@@ -10,68 +10,72 @@ Quotes are Ben's, with typos corrected. Where a project's own spec says somethin
 - Portfolio: `docs/voice-profile.md`.
 - Montausier: `site/source/ds.css` and `COPY_DECK.md`.
 
-## Voice, everywhere
+## Voice
 
-1. **Write in the reader's language, not the maker's.** Keep the mechanics, internal names and business model out of sight. The reader should see why they would want to act.
+These points are tagged the same way as the design section below. **[stated]** means Ben said it as a rule. **[observed]** means a pattern Claude noticed, which is not a rule until Ben confirms it.
+
+1. **[stated]** **Write in the reader's language, not the maker's.** Keep the mechanics, internal names and business model out of sight. The reader should see why they would want to act.
    - "The microtext across the site should be written in the language of product marketing, emphasising why a user should want to take an action."
    - "We never want to say outright how many sellers we're drawing from. That is supply side information."
    - "We shouldn't use internal framing / branding here." This was about the Brand Story Lab name in an intro. Methodology names belong in the process section.
    - Use the trade's words: "art selections", not "mood board". "A three-part restoration programme", not "a phased plan".
-2. **Actions and scenes, not nouns.** Start with a verb, then add a sensory scene with a real place in it.
+2. **[stated, Montausier Life cards and the Atelierista library]** **Actions and scenes, not nouns.** Start with a verb, then add a sensory scene with a real place in it.
    - The model is the Life cards: "Sleep in. Wake slowly in the tower room with the rustling treetops at your window."
    - The same applies to product copy: "action oriented copy: learn what you need to navigate… with confidence."
-3. **Open wide, then go personal.** Start with the wider trend or tension, then the place or person, then Ben.
+3. **[stated, portfolio cases]** **Open wide, then go personal.** Start with the wider trend or tension, then the place or person, then Ben.
    - "This should open like a Monocle article: in a world of top 10 lists, travelers are increasingly searching for…"
    - "Leaders are asked to steer growth, change and culture at the same time, and when they need help, it is rarely clear who to turn to."
-4. **Long, connected editorial sentences in cases and long copy.**
+4. **[stated, portfolio cases]** **Long, connected editorial sentences in cases and long copy.**
    - "Longer sentences, written like a senior editorial copywriter… clearly transition and not stack."
    - Short lines are for headlines, card verbs and the essays, and are used sparingly even there.
-5. **Confident, never self-undercutting.** Cut anything that makes the work smaller.
+5. **[observed across several comments]** **Confident, never self-undercutting.** Cut anything that makes the work smaller.
    - "Take this out, it's disparaging."
    - "Remove [the Squarespace] mention as it feels like I'm discounting it."
    - "Lead with the market case on top line… have the hedged conservative case in the investment brief."
    - "Leave off the hedges against claims for now (not tested, etc.)."
-6. **Honest once, in the right place.** Status, disclosures and caveats appear once, small and muted, and not as a closing run of disclaimers. Confidence never means inventing facts, figures, quotes or sources. A claim the evidence doesn't support becomes a question for Ben, not a hedge in the copy.
-7. **Choose the richer name.** Prefer the warmer, higher-standing word:
+6. **[observed; the Montausier disclosure brief is Ben's own]** **Honest once, in the right place.** Status, disclosures and caveats appear once, small and muted, and not as a closing run of disclaimers. Confidence never means inventing facts, figures, quotes or sources. A claim the evidence doesn't support becomes a question for Ben, not a hedge in the copy.
+7. **[observed]** **Choose the richer name.** Prefer the warmer, higher-standing word:
    - "a legendary career", "the work of artist Ellsworth Kelly";
    - "the grand cognac houses", "the ancient walnut trees";
    - "Centuries of secrets to explore".
-8. **Say it once, and vary the words.**
+8. **[stated, Montausier and the portfolio]** **Say it once, and vary the words.**
    - "Too much house here: use manoir, chateau, estate and house for variability."
    - "This feels duplicitous, keep it out."
    - Drop a repeated "the" before room names.
-9. **Ben in the work: a peer and co-creator, deciding with purpose.**
+9. **[stated, portfolio cases]** **Ben in the work: a peer and co-creator, deciding with purpose.**
    - "A peer, a partner and co-creator. I create the container."
    - Decisions sit in the first person with their purpose: "When shaping the brand, I…"
-10. **Ground choices in a person or a place, not a coined label.** No capitalised, quoted frameworks such as "Preservation + Invention". Use a reference the reader already knows:
+10. **[stated, portfolio cases]** **Ground choices in a person or a place, not a coined label.** No capitalised, quoted frameworks such as "Preservation + Invention". Use a reference the reader already knows:
     - "contemporary historic preservation";
     - "a Parisian Left Bank collector's sensibility with regional brocante accents".
-11. **Calls to action are short and the same everywhere.** "Get started" (Atelierista). "Partner" (Montausier).
+11. **[stated, per project]** **Calls to action.** "Get started" everywhere in Atelierista. "Partner" on the Montausier button.
 
-## Design, everywhere
+## Design
 
-1. **Imagery carries the work.**
-   - **One coherent world.** Use one grade across a set: "like film but not too staticky or opaque."
-   - **Ben's own photographs first.**
-   - **The specific right work.** Use a Soulages, not a generic figure. Rails of works show "diversity and range of mediums and period."
-2. **Sharp or not at all.** "All screenshots… need to be SVG scalable high quality images." Use Ben's vector marks wherever a mark appears.
-3. **Centered, generous, aligned.**
-   - Center section content and filters; Ben's Airbnb.com reference is the source for this.
-   - Headlines run to at most two lines, with more white space above them.
-   - Text sizes match the nav.
-   - "When in doubt scale them slightly down."
-4. **Subtract.** Remove eyebrow labels, extra rules, duplicate marks, decorative backgrounds and any text that's "not needed". Filters only appear at the top level when they matter there.
-5. **One quiet moment of motion, tied to an action.** Examples:
+**Read this first.** Most of Ben's design feedback is about one element on one page. It isn't a general rule. Each point below is tagged:
+- **[stated]**: Ben said it as a rule. The scope is given.
+- **[observed]**: a pattern Claude noticed across several comments. It is not a rule until Ben confirms it.
+
+Don't turn a single fix into a site-wide rule. For example, Ben centered certain Atelierista landing sections and its search and filter bar. That doesn't mean centering everything, and it is not a rule.
+
+1. **Imagery.**
+   - **[stated, Montausier and the portfolio's Montausier case]** One grade across the set: "like film but not too staticky or opaque."
+   - **[stated, Montausier]** Ben's own photographs are in use: "those are my images."
+   - **[stated, Atelierista hero rail]** "Diversity and range of mediums and period."
+2. **[stated, portfolio]** "All screenshots on the site need to be SVG scalable high quality images." **[stated, Montausier and the portfolio]** Use Ben's vector marks where those marks appear.
+3. **[stated, Atelierista landing]** Paragraph sizes are aligned across the landing page. "When in doubt scale them slightly down."
+4. **[observed]** Ben often removes things: eyebrow labels, extra rules, duplicate marks, decorative backgrounds, and text that's "not needed". Propose removals; don't assume them.
+5. **[observed]** When Ben asks for motion, he asks for one moment tied to an interaction:
    - a shimmer that plays once across the whole pill box;
    - a cursor-reactive gold panel;
    - images that move behind as you scroll.
 
-   Never loop for decoration, and always honour reduced motion.
-6. **Airbnb is the quality benchmark.** This covers tab shimmer, centered filters and three clear product pillars. Ben's Airbnb Originals case is the model for case studies.
-7. **Show the system and the process.**
-   - Brand marks side by side on one ground.
-   - Process boards as a slider through the phases.
-   - Interactive models that show the product, market and acquisition thinking.
+   This describes what he has asked for. It is not permission to add motion.
+6. **[observed]** Ben points to Airbnb as a reference for particular patterns, such as the tab shimmer and the Discover · Collect · Learn pillars. **[stated, portfolio]** His Airbnb Originals case is the model for case-study register and length.
+7. **[stated, portfolio]** Show the system and the process:
+   - marks side by side on one ground;
+   - Kate Shaw's process boards as a slider through the phases;
+   - **[stated, portfolio homepage]** two cases per card on the capabilities section.
 
 ## Open decisions for Ben
 
