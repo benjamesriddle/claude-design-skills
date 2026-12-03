@@ -67,6 +67,47 @@ Ben confirmed these on 3 December. They describe his own copy (the Life cards, t
 
 **Watch for: his signature phrases.** These are his, and they repeat easily: *ripe for*, *next chapter*, *bring to life*, *confidence*, *unhurried*, *invitation*. Use each one at most once per page. "Ripe for" appeared three times in one day's drafts. Also watch for travel-copy stock endings such as "your next adventure awaits".
 
+## Lessons from Ben's edits to portfolio case copy
+
+Ben confirmed these on 3 December. They come from his comments and edits on the Montausier and Kate Shaw cases, 2–3 December.
+
+1. **Nothing makes the client, the place or Ben look smaller.** True details get cut when they diminish the work.
+   - "The first question was whether anyone would come" → "Take this out, it's disparaging."
+   - "Overlooked" → removed. "Forgotten" → "tucked away in the Charente".
+   - "Self-initiated" tags → removed throughout.
+   - Squarespace and kateshaw.me → removed: "it feels like I'm discounting it."
+2. **A caveat becomes a statement of intent.** Ben's rewrite of "The scenes are proposed lifestyle scenes, not taken at Montausier":
+   > "I assembled scenes of an easy summer life with friends in the countryside to show how the house will feel when fully brought to life."
+
+   The facts stay the same; the framing becomes art direction. Status goes in one line near the top, the close is confident, and any disclosure sits at the end in small muted text.
+3. **The story unfolds in order, and nothing jumps ahead.** Start with the world, then the place or person, then how Ben arrived, then the work, then the result.
+   - "We shouldn't introduce features before the website and identity are presented."
+   - Named methods such as Brand Story Lab go in the process section, "not in the intro".
+4. **AI belongs in the credits, not the story.** "I used AI as a research partner…" became:
+   > "While on a trip to Paris, I experienced this context first hand and discovered the manor house through a bout of travel research."
+
+   Tell discovery as lived experience.
+5. **Every title, tag and reference is exact.**
+   - "Directing leadership capabilities and learning at Airbnb", not "building leadership".
+   - "The work of artist Ellsworth Kelly", not "Kelly's work".
+   - Remove tags that don't fit, such as "Experience Design" on Montausier.
+   - Every capability needs its proof: "add 0 to 1 product management… the AI tools I built demonstrate that."
+6. **A design choice is explained by what it means to people.**
+   - Kate's symbols are "states of being that Kate and her target audience move through as they navigate change".
+   - The Montausier interiors start from Abbé Michon's own life between Paris and Aquitaine.
+7. **Process is a relationship over time, not a list of steps.**
+   - "Over the course of our sessions, our conversations kept returning…"
+   - "As a peer, a partner and co-creator. I create the container… interviews, workshops and homework… over the course of multiple sessions."
+8. **Signposted transitions.** Open a paragraph with a phrase that steers the reader: "When shaping the brand,", "When it comes to copy,", "I then created a full renovation cost model…".
+9. **Place things by their neighbours and their origins.**
+   - Extend the sweep: "and shores of the Atlantic".
+   - Add the journey behind an idea: "to the Middle East to create Moorish-inspired…".
+
+**Where a Claude draft went wrong (3 December):**
+- **"Robust" and "your essay voice" were misread as short essay-style lines.** Ben meant a fuller editorial voice. Essays and cases are different registers.
+- **"Short and sweet" was misread as fewer words.** He meant a tight four-part structure with nothing wasted. He then added a Monocle-style opening and more context, so density matters more than word count.
+- **Status was written as a closing run of disclaimers.** Ben wants one line of intent and one muted footnote.
+
 ## Design
 
 **Read this first.** Most of Ben's design feedback is about one element on one page. It isn't a general rule. Each point below is tagged:
