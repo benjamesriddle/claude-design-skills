@@ -15,7 +15,7 @@ Study how other products work, then rebuild the best parts in our own design and
 
 ## Research only: hand the rest on
 
-A teardown session researches and proposes; it does not build. Builds go to the project's build session, brand and copy to its brand session, roadmap and decisions to its strategy session (Atelierista: Main, Brand Lab, Strategy Lab; owner, 11 Dec 2026). Hand each finding over with its evidence and labels, and send owner calls to whoever keeps the decisions log.
+A teardown session is the R&D lab across all of Ben's projects: it explores with Ben, researches and proposes, then packages each finding and hands it on. It does not build. Atelierista findings go to its strategy session, which runs them through the roadmap and validation with the readers and the C-suite before Main builds; Estate Worlds leads go to the Estate Worlds session to build on; Montausier findings go to Montausier strategy for approval before build (owner, 11 Dec 2026). Hand each finding over with its evidence and labels, and send owner calls to whoever keeps that project's decisions log.
 
 ## Evidence ladder: public first, deeper only with the owner's OK
 
