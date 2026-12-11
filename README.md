@@ -32,3 +32,4 @@ To use these in every project, not just this repo, run in Claude Code:
 `chat-uploads/` holds single-file skills to add under claude.ai Settings, Capabilities, Skills, so they sync to every session.
 
 - `product-teardown.md`: study competitors' and reference products (public pages, REA on public bundles, approved test accounts only), label the evidence, run the review loop and the missed-feature sweep, then suggest features in our own words. Tested with a no-skill baseline and a with-skill run, 10 Dec 2026.
+- `dpm.md`: keep a roadmap or release accountable: verdict first, an owner and date on every item, a slip log, recommendations on every decision, branch hygiene. Tested 11 Dec 2026 against a no-skill baseline (which asked open questions, left owners blank and kept no slip log) and a with-skill run (all closed).
