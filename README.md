@@ -26,3 +26,9 @@ To use these in every project, not just this repo, run in Claude Code:
 /plugin marketplace add nutlope/hallmark
 /plugin install hallmark@hallmark
 ```
+
+## Skills to upload to claude.ai
+
+`chat-uploads/` holds single-file skills to add under claude.ai Settings, Capabilities, Skills, so they sync to every session.
+
+- `product-teardown.md`: study competitors' and reference products (public pages, REA on public bundles, approved test accounts only), label the evidence, run the review loop and the missed-feature sweep, then suggest features in our own words. Tested with a no-skill baseline and a with-skill run, 10 Dec 2026.
