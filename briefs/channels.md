@@ -18,7 +18,7 @@ session is replaced, update its row here first.*
 | Estate Worlds | **Estate Worlds** | session_012xnJyhhdvDhZ6Jb5RWmZZg | estate-worlds | Everything for the studio: roadmap, decisions, kit, fast tracks, Readings, build | REA Lab |
 | Skills | **Skills Workshop** | session_012xnJyheCJ8VmRL2anz96ha | claude-design-skills | Shared skills and Ben's direction briefs | any channel, as a proposal |
 | Invisible House | **Invisible House** | session_012xnJyipddBXhFhKkVXb4mF | invisible-house- | That project | Ben |
-| Portfolio | **Portfolio Site** | session_012xnJyiip8Vanv6Kg99XfRg | the portfolio repo | Ben's site | Ben |
+| Portfolio | **Portfolio Site** | session_012xnJyiip8Vanv6Kg99XfRg | portfolio | Ben's site and his published skills (`public/downloads/skills/`) | Ben |
 
 ## Routing
 
@@ -36,11 +36,12 @@ session is replaced, update its row here first.*
 - **Log it where it was said.** A call Ben makes in a channel is logged by that channel, in its project's
   `docs/DECISIONS.md`, dated and in his words, before anyone relays it.
 - **Read, don't relay.** Other channels read that log, not each other's summaries. A relayed "Ben approved it" counts as
-  *reported* until it is in his words or in a merged log (see the `dpm` skill).
+  *reported* until it is in his words or in a merged log.
 - **One log per repo**, newest first. When two branches edit the same log, the project's strategy channel proposes the
   merge order.
 
 ## Keeping plans accountable
 
-Every roadmap and status update follows the `dpm` skill: a verdict first, an owner and a date on every item, a slip
-log, recommendations on every decision, and branch hygiene.
+Every roadmap, status update and handoff follows Ben's **Design Program Manager** skill (`design-program-manager`; source:
+`portfolio/public/downloads/skills/design-program-manager/SKILL.md`). Add it under claude.ai Settings, Capabilities,
+Skills so every channel has it.
