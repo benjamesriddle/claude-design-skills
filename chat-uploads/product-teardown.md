@@ -13,6 +13,10 @@ Study how other products work, then rebuild the best parts in our own design and
 2. **Check what Ben has already allowed.** Look in the repo's `docs/DECISIONS.md` and the conversation. Standing permissions so far: REA on public bundles "for all of my work"; test accounts only for sites he named, under a plus-address he approved. Anything not on that list, ask once; if he hasn't answered by the deadline, stay on step 1–2 of the ladder and say what you couldn't see.
 3. **Check what is already built** (STATUS, main) so you don't propose what exists.
 
+## Research only: hand the rest on
+
+A teardown session researches and proposes; it does not build. Builds go to the project's build session, brand and copy to its brand session, roadmap and decisions to its strategy session (Atelierista: Main, Brand Lab, Strategy Lab; owner, 11 Dec 2026). Hand each finding over with its evidence and labels, and send owner calls to whoever keeps the decisions log.
+
 ## Evidence ladder: public first, deeper only with the owner's OK
 
 | Step | What | Needs |
