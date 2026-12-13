@@ -26,3 +26,5 @@ To use these in every project, not just this repo, run in Claude Code:
 /plugin marketplace add nutlope/hallmark
 /plugin install hallmark@hallmark
 ```
+
+- `brand-from-scratch.md`: build a brand from nothing in three phases with a stop for Ben after each: (1) the Brand Story Lab (niche, audiences, archetype, story and its arc); (2) voice and two or three visual territories from the design and copy skills; (3) a name, a brand kit and a landing page built beat by beat on the story arc, with template tells removed. Drafted 13 Dec 2026; packaged by Skills Workshop; not yet tested against a baseline.
